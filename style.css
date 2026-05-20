@@ -1,0 +1,269 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Karla", sans-serif;
+    
+}
+body{
+    background-color: #f5f7fa;
+    color: #222;
+}
+header{
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: white;
+    padding: 1rem 0;
+    
+}
+.navbar .logo{
+    font-size: 1.7rem;
+    color: #007BFF;
+    font-weight: 600;
+}
+.navbar-items-one a{
+    text-decoration: none;
+    margin-left: 40px;
+    color: #222;
+    font-weight: 600;
+}
+.navbar-items-one a:hover{
+    color: #007BFF;
+}
+.navbar-items-two i{
+    margin-right: 1rem;
+}
+.navbar-items-two i:hover{
+    cursor: pointer;
+    color: #007BFF;
+}
+.navbar-items-two svg:hover{
+    color: #007BFF;
+    cursor: pointer;
+}
+.navbar-items-two button{
+    padding: 10px 1rem;
+    border-radius: 10px;
+    border: 1px solid #007BFF;
+    background-color: #007BFF;
+    color: white;
+    margin-left: 1.5rem;
+    font-size: 1rem;
+    cursor: pointer;
+}
+.navbar-items-two button:hover{
+    background-color: #0d2845;
+    transition: 0.5s;
+}
+/*--Hero section--*/
+.hero{
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-image: url(istockphoto-872549130-612x612.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+}
+.hero-container h1{
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+.hero-container p{
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+}
+.hero-container .btn{
+    padding: 12px 28px;
+    text-align: center;
+    font-size: 1rem;
+    background-color: #007BFF;
+    color: #ffff;
+    border: 1px solid #007BFF;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.hero-container .btn:hover{
+    background-color: #0d2845;
+    border: 1px solid #0d2845;
+}
+
+/*---category section---*/
+.category{
+    text-align: center;
+    padding: 4rem 90px;
+}
+.category h2{
+    font-weight: 700;
+    font-size: 2rem;
+}
+.categories{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    margin: 2rem 3rem;
+    gap: 20px;
+}
+.categories .cards{
+    background-color: white;
+    box-shadow: 0px 5px  10px #babcbe;
+    padding: 30px;
+    border-radius: 13px;
+    transition: 0.5s;
+    cursor: pointer;
+}
+.categories .cards i{
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+    color: #007BFF;
+}
+.categories .cards p{
+    font-size: 20px;
+    font-weight: 600;
+}
+.categories .cards:hover{
+    transform: translatey(-5px);
+    box-shadow: 1px 5px 10px rgb(70, 70, 225);
+}
+
+/*---product Section---*/
+.product{
+    text-align: center;
+    padding: 1rem 5rem 90px 100px;
+}
+.product h3{
+    font-weight: 700;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+.product-cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+}
+.product-cards .cards{
+    background-color: white;
+    box-shadow: 0 5px 10px rgb(142, 146, 152);
+    border-radius: 10px;
+    overflow: hidden;
+    padding-bottom: 3rem;
+    margin-top: 2rem;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.product-cards .cards:hover{
+    transform: translateY(-5px);
+    box-shadow: 1px 5px 10px rgb(70, 70, 225);
+}
+.product-cards .cards img{
+    height: 15rem;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+.cards .cards-items{
+    margin-top: 2rem;
+    text-align: start;
+    padding-left: 20PX;
+}
+.cards-items p{
+    font-size: 20px;
+    font-weight: 550;
+    margin-bottom: 0.5rem;
+}
+.cards-items span{
+    margin-right: 1rem;
+    color: #007BFF;
+}
+.cards-items .star{
+    color: orange;
+    margin-top: 5px;
+}
+
+.cards-items .btn-addToCart{
+    padding: 12px 28px;
+    background-color: #007BFF;
+    border-radius: 10px;
+    color: white;
+    margin: 5px 0;
+    border: 1px solid #007BFF;
+    transition: 0.5s;
+    font-size: 1rem;
+}
+.cards-items .btn-addToCart:hover{
+    background-color: #103155;
+}
+/*-----offer Banner --*/
+.offer-banner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 4rem 5rem;
+    padding: 3rem 4rem;
+    background-color: #007BFF;
+    color: white;
+    border-radius: 1rem;
+    text-align: center;
+}
+.offer-banner h4{
+    font-size: 2.7rem;
+    margin-bottom: 10px;
+}
+/*--customer reviews section ---*/
+.reviews{
+    text-align: center;
+    margin: 0rem 4rem 5rem 4rem;
+}
+.reviews h4{
+    font-size: 2rem;
+    font-weight: 700;
+}
+.reviews .customer-reviews{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    margin-top: 1.5rem;
+    gap: 1rem;
+}
+.customer-reviews .cards{
+    background-color: rgb(255, 255, 255);
+    padding: 2rem 3rem;
+    border-radius: 1rem;
+    box-shadow: 0 2px 10px rgb(97, 86, 86);
+}
+/*-----footer secton---*/
+footer{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    background-color: #000000;
+    color: white;
+    padding: 4rem 4rem;
+    gap: 1rem;
+}
+footer .card h5{
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+footer .card a{
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    margin-bottom: 10px;
+}
+footer .card p{
+    margin-bottom: 10px;
+}
+footer .card i{
+    margin: 5px 5px 0 0;
+    font-size: 1rem;
+}
+footer .card i:hover{
+    color: #007BFF;
+}

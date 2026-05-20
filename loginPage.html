@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Login Page</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #e6ecf3;
+
+        }
+
+        .login-section {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: "Karla", sans-serif;
+        }
+
+        .login {
+            background-color: white;
+            box-shadow: 0 5px 10px rgb(55, 54, 54);
+            padding: 3rem;
+            border-radius: 12px;
+            width: 30vw;
+            text-align: center;
+        }
+
+        .login input {
+            width: 100%;
+            padding: 12px;
+            border-radius: 12px;
+            border: 1px solid black;
+            margin: 12px 0 10px 0;
+        }
+
+        .login .loginBtn {
+            width: 100%;
+            padding: 12px;
+            background-color: #007BFF;
+            border: 1px solid #007BFF;
+            font-size: 1rem;
+            color: white;
+            border-radius: 12px;
+            cursor: pointer;
+            margin-bottom: 10px;
+        }
+
+        .login .loginBtn:hover {
+            background-color: #094b91;
+            transition: 0.5s;
+            font-size: 18px;
+        }
+
+        .login .register span {
+            color: #007BFF;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        input::-ms-reveal,
+        input::-ms-clear {
+            display: none;
+        }
+
+        .passwordBox {
+            position: relative;
+        }
+
+        .passwordBox i {
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translatey(-50%);
+            cursor: pointer;
+        }
+
+        .passwordBox i:hover {
+            color: #007BFF;
+            transition: 0.5s;
+        }
+    </style>
+</head>
+
+<body>
+    <section class="login-section">
+        <div class="login">
+            <h2>Login</h2>
+            <input type="email" placeholder="Enter Email">
+            <div class="passwordBox">
+                <input type="password" placeholder="Enter Password" class="password-input">
+                <i class="fa-solid fa-eye passwordEye"></i>
+            </div>
+            <button class="loginBtn">Login</button>
+            <div class="register">
+                <p>Don't have account? <span class="register-page-btn">Register</span></p>
+            </div>
+        </div>
+    </section>
+    <script>
+        let passwordInput = document.querySelector(".password-input");
+        let passwordEye = document.querySelector(".passwordEye");
+        let loginBtn = document.querySelector(".loginBtn");
+        let registerPageBtn= document.querySelector(".register-page-btn");
+
+        passwordEye.addEventListener("click", () => {
+            if (passwordInput.type === "password") {
+                passwordInput.type = "text";
+            }
+            else {
+                passwordInput.type = "password";
+            }
+        });
+
+        loginBtn.addEventListener("click" , () => {
+    
+            if(passwordInput.value ==""){
+                alert("Please enter the currect password");
+            }
+            else if(passwordInput.value.length <6){
+                alert('please enter 6 degit password');
+            }
+        });
+        //for open register page
+        registerPageBtn.addEventListener("click" , () =>{
+            window.location.href= "registretionPage.html";
+        });
+
+    </script>
+</body>
+
+</html>

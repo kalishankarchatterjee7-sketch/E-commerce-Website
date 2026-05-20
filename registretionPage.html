@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Creat account page</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: whitesmoke;
+        }
+
+        .registretion-page {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: "Karla", sans-serif;
+        }
+
+        .registretion-from {
+            width: 30vw;
+            background-color: white;
+            padding: 3rem;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px gray;
+            text-align: center;
+        }
+
+        .registretion-from input {
+            width: 100%;
+            padding: 10px;
+            border-radius: 10px;
+            border: 1px solid black;
+            margin: 10px 0 10px 0;
+            font-size: 1rem;
+            outline: none;
+        }
+
+        .registretion-from input:focus {
+            border: 1px solid #007BFF;
+            box-shadow: 0 0 8px #007BFF;
+        }
+
+        .passwordBox {
+            position: relative;
+        }
+
+        .passwordBox i {
+            position: absolute;
+            top: 50%;
+            right: 14px;
+            transform: translatey(-50%);
+            cursor: pointer;
+        }
+
+        .passwordBox i:hover {
+            color: #007BFF;
+        }
+
+        input::-ms-reveal,
+        input::-ms-clear {
+            display: none;
+        }
+
+        .register-btn {
+            width: 100%;
+            padding: 12px;
+            border-radius: 10px;
+            border: 1px solid black;
+            background-color: #007BFF;
+            color: white;
+            font-size: 18px;
+            margin: 10px 0 10px 0;
+        }
+
+        .register-btn:hover {
+            background-color: #185291;
+            cursor: pointer;
+            transition: 0.5s;
+        }
+
+        p {
+            font-size: 1rem;
+        }
+
+        p span {
+            color: #007BFF;
+            font-size: 18px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <section class="registretion-page">
+        <div class="registretion-from">
+            <h2>Creat Acount</h2>
+            <input type="text" placeholder="Full Name" name="name">
+            <input type="email" placeholder="Email" name="email">
+            <div class="passwordBox">
+                <input type="password" placeholder="Password">
+                <i class="fa-solid fa-eye passwordEye"></i>
+            </div>
+            <div class="passwordBox">
+                <input type="password" placeholder="Confirm password" class="password">
+                <i class="fa-solid fa-eye passwordEye"></i>
+            </div>
+            <button class="register-btn">Register</button>
+            <p>Already have account? <span class="login-page">Login</span></p>
+            <div></div>
+        </div>
+        <script>
+            let inputs = document.querySelectorAll("input");
+            let registerBtn = document.querySelector(".register-btn");
+            let passwordBox = document.querySelector(".password");
+            let loginPage = document.querySelector(".login-page");
+
+            registerBtn.addEventListener("click", () => {
+                inputs.forEach((input) => {
+                    if (input.value == "") {
+                        input.style.border = "1.5px solid red";
+                        input.style.boxShadow = "0 0 10px red";
+                        input.placeholder = `please enter ${input.name}`;
+                    }
+                })
+            });
+            inputs.forEach((input) => {
+                input.addEventListener("input", () => {
+                    if (input.value != "") {
+                        input.style.border = "1.5px solid #007BFF";
+                        input.style.boxShadow = "0 0 10px #007BFF";
+                    }
+                    else{
+                        input.style.border = "1.5px solid red";
+                        input.style.boxShadow = "0 0 10px red";
+                        input.placeholder = `please enter ${input.name}`;
+                    }
+                });
+            })
+
+            passwordBox.addEventListener("input" , ()=> {
+                if(passwordBox.value.length <6){
+                    passwordBox.style.border = "2px solid red";
+                }
+
+            })
+
+            //to oppen login page
+            loginPage.addEventListener("click", () =>{
+                window.location.href = "loginPage.html";
+              // window.open("loginPage.html");//open with new tap
+            });
+        </script>
+    </section>
+</body>
+
+</html>

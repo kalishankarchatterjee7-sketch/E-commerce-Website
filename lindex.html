@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>E-commerce Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!--the section of navbar-->
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                ShopX
+            </div>
+            <div class="navbar-items-one">
+                <a href="">Home</a>
+                <a href="">Shop</a>
+                <a href="">About</a>
+                <a href="">Cart</a>
+            </div>
+            <div class="navbar-items-two">
+                <i class="fa fa-search"></i>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart"
+                    viewBox="0 0 16 16">
+                    <path
+                        d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2" />
+                </svg>
+                <button onclick="window.location.href = 'loginPage.html'">Login</button>
+                <button onclick="window.location.href = 'registretionPage.html'">Register</button>
+            </div>
+        </div>
+    </header>
+    <!--the section of hero-->
+    <div class="hero">
+        <div class="hero-container">
+            <h1>Summer Collection 2026</h1>
+            <p>Discover modern fashion with huge discounts</p>
+            <div>
+                <button class="btn">Shop Now</button>
+            </div>
+        </div>
+    </div>
+    <!----Category section------>
+    <div class="category">
+        <h2 class="category-title">Shop By Category</h2>
+        <div class="categories">
+            <div class="cards">
+                <i class="fa-solid fa-shirt"></i>
+                <p>Fashion</p>
+            </div>
+            <div class="cards">
+                <i class="fa-solid fa-shoe-prints"></i>
+                <p>Shoes</p>
+            </div>
+            <div class="cards">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <p>Phone</p>
+            </div>
+            <div class="cards">
+                <i class="fa-solid fa-clock"></i>
+                <p>Watches</p>
+            </div>
+        </div>
+    </div>
+    <!---product section-->
+    <div class="product">
+        <h3>Featured product</h3>
+        <div class="product-cards">
+            <div class="cards">
+                <img src="nike_shoes.jpg" alt="shoes">
+                <div class="cards-items">
+                    <p>Nike Air Shoes</p>
+                    <span><del> &#8377;2000 </del></span><span> &#8377;138</span>
+                    <div class="star">★★★★☆</div>
+                    <button class="btn-addToCart">Add To Cart</button>
+                </div>
+            </div>
+            <div class="cards">
+                <img src="rolex_wotch.jpg" alt="watch">
+                <div class="cards-items">
+                    <p>Luxury Watches</p>
+                    <span><del> &#8377;20000 </del></span><span> &#8377;1938</span>
+                    <div class="star">★★★★★</div>
+                    <button class="btn-addToCart">Add To Cart</button>
+                </div>
+            </div>
+            <div class="cards">
+                <img src="phone.jpg" alt="phone">
+                <div class="cards-items">
+                    <p>Phones</p>
+                    <span> <del>&#8377;20000</del></span><span> &#8377;1938</span>
+                    <div class="star">★★★★☆</div>
+                    <button class="btn-addToCart">Add To Cart</button>
+                </div>
+            </div>
+            <div class="cards">
+                <img src="istockphoto-872549130-612x612.jpg" alt="t-shert">
+                <div class="cards-items">
+                    <p>T-Shirt</p>
+                    <span> <del>&#8377;20000</del></span><span> &#8377;1938</span>
+                    <div class="star">★★★★☆</div>
+                    <button class="btn-addToCart">Add To Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!---offer Banner section-->
+    <div class="offer-banner">
+        <div>
+            <h4>Free Shipping Over &#8377;999</h4>
+            <p>Limited time offer on all products</p>
+        </div>
+    </div>
+    <!---customer Reviews section-->
+    <div class="reviews">
+        <h4>Customer Reviews</h4>
+        <div class="customer-reviews">
+            <div class="cards">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>Amazing Quality product and first delivery.</p>
+            </div>
+            <div class="cards">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>Very professional website and great support.</p>
+            </div>
+            <div class="cards">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>Best shopping experience for beginners project</p>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="card">
+            <h5>ShopX</h5>
+            <p>Model of E-commerce website built for learning project</p>
+        </div>
+        <div class="card">
+            <h5>Quick link</h5>
+            <div><a href="">Home</a></div>
+            <div><a href="">Shop</a></div>
+            <div><a href="">About</a></div>
+        </div>
+        <div class="card">
+            <h5>Contact</h5>
+            <p>Email: shopx@gmail.com</p>
+            <p>Phone: +91 8250459279</p>
+        </div>
+        <div class="card">
+            <h5>Follow Us</h5>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-square-instagram"></i>
+            <i class="fa-brands fa-github"></i>
+        </div>
+    </footer>
+</body>
+
+</html>
